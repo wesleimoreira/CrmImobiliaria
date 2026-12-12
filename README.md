@@ -12,11 +12,11 @@ Um sistema de gestão completo para imobiliárias, desenvolvido em **.NET 10 com
 - **Financeiro**: Repasses, despesas, controle de fluxo de caixa
 
 ### 🎯 Diferenciais
-- ✅ Licença de uso **vitalícia** (pagamento único, sem mensalidade)
-- ✅ Hospedagem sob **seu domínio** (não dependência de provedores)
-- ✅ Todos os 17 módulos inclusos desde o início
-- ✅ Suporte direto (sem central de atendimento terceirizada)
-- ✅ Sem multa de fidelidade ou cancelamento
+- ✅ Módulos comercial, locação, loteamentos, comissões e financeiro integrados
+- ✅ Execução local ou em servidor próprio com Docker Compose
+- ✅ Arquitetura em camadas com testes de domínio
+- ✅ Banco de dados SQL Server com Entity Framework Core
+- ✅ Projeto pessoal de portfólio, em evolução contínua
 
 ## 🛠️ Stack Tecnológico
 
@@ -154,7 +154,7 @@ As migrações são aplicadas automaticamente na primeira execução.
 
 ```env
 # Banco de dados
-MSSQL_SA_PASSWORD=SenhaForte#2026
+MSSQL_SA_PASSWORD=<sua-senha>
 
 # Aplicação
 ASPNETCORE_ENVIRONMENT=Production
